@@ -30,4 +30,4 @@ windows-link = "0.100"
 
 [dev-dependencies]
 similar-asserts = "2"
-windows-bindgen = "0.100"
+windows-bindgen = "0.104"
